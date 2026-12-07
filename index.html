@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gally-la company</title>
+
+    <link rel="icon" type="image/png" href="images/gallyla-5603-4c55-8a9f-5fb0fe648849.png">
+    <link rel="stylesheet" href="CSS/index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+    <header class="main_header">
+        <div class="header-left">
+            <button class="menu-toggle">
+                <span class="menu-icon">
+                    <i></i>
+                    <i></i>
+                </span>
+                <span class="menu-text">MENU</span>
+            </button>
+            <nav class="slide-menu">
+                <a href="featured.html">Featured</a>
+                <a href="shop.html">SHOP</a>
+                <a href="about.html">ABOUT</a>
+            </nav>
+        </div>
+
+        <div class="header_logo">
+            <a href="index.html"><img src="images/ChatGPT Image Sep 14, 2026, 07_32_35 PM.png" alt="logo"
+                    class="logo_img"></a>
+        </div>
+
+        <div class="header_right">
+            <span>Welcome</span>
+            <span>to</span>
+            <strong class="vibrate-1">Water 7 ⚓️</strong>
+        </div>
+
+
+    </header>
+
+    <main class="main page-1">
+        <video autoplay loop class="Video">
+            <source src="Videos/Background Video.mp4" type="video/mp4">
+        </video>
+        <h2 data-aos="fade-left">one piece</h2>
+        <h1 data-aos="fade-left">sail into your future</h1>
+        <p data-aos="fade-left">Storms test the vessel, but time reveals the craftsmanship <br>
+            civilizations rise and fall, yet the sea welcomes the brave</p>
+
+    </main>
+
+    <main class="main page-2">
+        <div data-aos="fade-right"></div>
+        <p data-aos="fade-right">water 7 island</p>
+
+        <strong data-aos="fade-right">4 Blue and grand line <br>
+            1 ship , 1 <span> pirate king</span></strong>
+
+        <span data-aos="fade-right">The first ship to sail around the grand line in 800 years</span>
+        <button data-aos="fade-right">Explore more →</button>
+        <img src="images/ChatGPT Image Sep 17, 2026, 11_39_29 PM.png" alt="img" data-aos="fade-left">
+
+    </main>
+
+    <footer class="main page-3">
+        <div class="upper-body"></div>
+        <div class="under-body"></div>
+        <h1 data-aos="fade-right">Follow gally-la company</h1>
+        <img src="images/pngegg 2.png">
+        <div class="icon-list" data-aos="fade-left">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-tiktok"></i>
+        </div>
+        <strong data-aos="fade-right">gally-la factory</strong>
+        <p data-aos="fade-right">We're here to provide you with the best vessels and a seamless rental and sales experience. Stay connected
+            for updates, special offers, and more. Sail with confidence!</p>
+        <div class="box list-1" data-aos="fade-left">
+            <h2>quick link</h2>
+            <span><a href="index.html">Home</a></span>
+            <span><a href="featured.html">Featured</a></span>
+            <span><a href="shop.html">Shop</a></span>
+            <span><a href="about.html">About</a></span>
+        </div>
+        <div class="box list-2" data-aos="fade-left">
+            <h2>Media Center </h2>
+            <span>BBC</span>
+            <span>Channel 7 </span>
+            <span>News</span>
+        </div>
+        <div class="box list-3" data-aos="fade-left">
+            <h2>Pirate World </h2>
+            <span>Technology</span>
+            <span>Journey </span>
+        </div>
+        <div class="box list-4" data-aos="fade-left">
+            <h2>Partner </h2>
+            <span>Jetour</span>
+            <span>Honda</span>
+            <span>Toyota</span>
+            <span>Local+</span>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+    <script>
+        $(document).ready(function () {
+            // Menu Slide
+            $(".menu-toggle").click(function (e) {
+                e.stopPropagation();
+                $(".slide-menu").stop(true, true).slideToggle(350);
+                $(".menu-toggle").toggleClass("active");
+            });
+            $(document).click(function () {
+                $(".slide-menu").stop(true, true).slideUp(300);
+                $(".menu-toggle").removeClass("active");
+            });
+            $(".slide-menu").click(function (e) {
+                e.stopPropagation();
+            });
+        });
+
+    </script>
+
+    <script>
+        AOS.init({
+            duration: 2000, 
+            delay: 300,     
+            once: true      
+        });
+    </script>
+
+
+</body>
+
+</html>
